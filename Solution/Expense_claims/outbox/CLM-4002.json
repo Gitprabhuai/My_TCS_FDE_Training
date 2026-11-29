@@ -1,0 +1,19 @@
+{
+  "claim_id": "CLM-4002",
+  "decision": "needs_info",
+  "approved_amount_usd": 0.0,
+  "policy_refs": [
+    "EX-200"
+  ],
+  "flags": [],
+  "reply_to_employee": "Hi Prabhu,\n\nWe could not match the name on this claim to our employee directory, so we cannot review it yet. Please reply with your full name exactly as it appears in the employee directory. It would also help to add a description of the travel expense (what it was for, dates and itemised amounts), since the current description gives no detail. Once we have this, the claim will go back into review and a finance reviewer will make the final decision.\n\nFinance Operations",
+  "escalate_to": "none",
+  "escalate_reason": "",
+  "employee": "Prabhu",
+  "reasons": [
+    "'Prabhu' is not in the employee directory."
+  ],
+  "calculation": {},
+  "saved_at": "2026-11-29T21:04:22Z",
+  "revision": 1
+}
